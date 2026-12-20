@@ -1,1 +1,1 @@
-# RAG-Based-Expert-System-for-Mobile-Laptop-Recommendation
+# TechWise AI – RAG-Based-Product Recommendation System
